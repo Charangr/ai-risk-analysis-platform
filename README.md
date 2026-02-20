@@ -2,7 +2,8 @@
 ### MSc Thesis — Automated Risk Intelligence Pipeline
 
 🔗 **Full Source Code (GitLab):**  
-https://gitlab.com/YOUR-GITLAB-LINK
+(https://gitlab.computing.dcu.ie/charan.gorentlaravi2/2025-mcm-charan.gorentlaravi2-RiskAutomationTool/
+
 
 > This GitHub repository provides a technical overview of the architecture,
 > workflows, and engineering design behind the thesis project.
